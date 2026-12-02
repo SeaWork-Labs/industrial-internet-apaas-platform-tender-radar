@@ -1,0 +1,34 @@
+name: industrial-internet-apaas-platform-tender-radar
+display_name: "工业互联网aPaaS平台招投标商机雷达"
+display_name_en: "Industrial Internet aPaaS Platform Tender Radar"
+short_description: "面向工业互联网平台、工业aPaaS/低代码平台、工业APP平台、数字孪生平台与工业数据中台供应商查询招采公告及结果，区分平台建设、运营与工业软件产品。"
+description: "面向工业互联网平台（工业aPaaS/低代码平台、工业APP平台、数字孪生平台、工业数据中台、边云协同与工业物联网平台）供应商、集成商与运营服务商发现公开招采线索。根据公告采购标的识别平台建设、平台运营与工业软件产品采购形态，通用工业软件授权、纯硬件、云服务租用、网络与运维不自动视为平台建设，分别标注。默认全国近30天第1页，分析默认近6个月有限样本；按平台类型、地区、时间、金额、采购人和企业筛选，输出清单与核验状态。以公告原文及采购文件为准，不虚构建设内容、技术架构、资质或中标概率。"
+default_prompt: "请使用 $industrial-internet-apaas-platform-tender-radar 帮我查询工业互联网平台、工业aPaaS/低代码平台、工业APP平台、数字孪生平台与工业数据中台相关的招采公告与结果，按公告原文区分平台建设、平台运营与工业软件产品采购，并给出核验状态与原文链接。"
+examples_zh:
+  - "查全国近30天工业互联网平台与工业aPaaS平台采购公告，先看第1页。"
+  - "查江苏工业互联网平台建设，区分平台搭建、工业APP平台与低代码平台。"
+  - "分析近6个月工业互联网平台类公告的地区与平台类型分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide industrial internet platform and industrial aPaaS procurement notices from the past 30 days, starting with page one."
+  - "Find Jiangsu industrial internet platform construction, distinguishing platform build, industrial APP and low-code platforms."
+  - "Analyze the regional and platform-type distribution of industrial internet platform notices over six months, stating sample limits."
+interface:
+  type: retrieval
+  category: tender
+  display_name: "工业互联网aPaaS平台招投标商机雷达"
+  default_prompt: "请使用 $industrial-internet-apaas-platform-tender-radar 帮我查询工业互联网平台、工业aPaaS/低代码平台、工业APP平台、数字孪生平台与工业数据中台相关的招采公告与结果，按公告原文区分平台建设、平台运营与工业软件产品采购，并给出核验状态与原文链接。"
+  data_source: "世舶招投标数据 API"
+  supports:
+    - "招标公告查询"
+    - "中标结果查询"
+    - "采购意向查询"
+    - "变更澄清查询"
+    - "按地区/时间/金额/采购人筛选"
+    - "近6个月样本分析"
+  defaults:
+    area: "全国"
+    date_range_days: 30
+    page: 1
+    page_size: 10
+    analysis_window_months: 6
+    analysis_max_pages: 5
